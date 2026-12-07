@@ -1,7 +1,75 @@
 # 📱 OnePlusOSS Kernel Tracker
-> **Last Update:** Mon Dec  7 01:41:52 UTC 2026 (UTC)
+> **Last Update:** Mon Dec  7 10:55:56 UTC 2026 (UTC)
 Daily automated report for OnePlus Kernel branches.
 ### 📱 Kernel Status Report
+<details><summary><b>kernel_manifest</b></summary>
+
+#### Branch: `oneplus/sm6375` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `c76cb2c`
+* **Message:**  add oneplus_nord_ce4_lite_5g_b.xml
+---
+#### Branch: `oneplus/sm7550` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `eff3707`
+* **Message:** add oneplus_nord_ce4_b.xml (#162)
+---
+#### Branch: `oneplus/sm7635` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `4f1c561`
+* **Message:** add oneplus_nord_ce6.xml
+---
+#### Branch: `oneplus/sm7675` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `39d55cd`
+* **Message:** add oneplus_ace_3v_b.xml and oneplus_nord_4_b.xml
+---
+#### Branch: `oneplus/sm8450` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `dad6e18`
+* **Message:** oneplus_10_pro_b.xml
+---
+#### Branch: `oneplus/sm8475` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `e668dc9`
+* **Message:** correct spelling oneplus_ace2_b (#159)
+---
+#### Branch: `oneplus/sm8550` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `9429a78`
+* **Message:** add oneplus_ace2_pro_b.xml
+---
+#### Branch: `oneplus/sm8635` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `4621f02`
+* **Message:**  add oneplus_nord_5_b.xml
+---
+#### Branch: `oneplus/sm8650` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `bf362d8`
+* **Message:** add oneplus_ace3_pro_b.xml,oneplus_pad_pro_b.xml,oneplus_pad2_b.xml (#157)
+---
+#### Branch: `oneplus/sm8735` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `48b7872`
+* **Message:** add oneplus_nord_6.xml
+---
+#### Branch: `oneplus/sm8750` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `f8e5067`
+* **Message:** add oneplus_pad_2_pro_b.xml & oneplus_pad_3_b.xml
+---
+#### Branch: `oneplus/sm8845` ✅
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `60e801f`
+* **Message:** add oneplus_15r.xml
+---
+#### Branch: `oneplus/sm8850` 🔄 Updated
+* **Kernel Version:** `N/A`
+* **Commit SHA:** `7bd020f`
+* **Message:** update rust to 1.82.0.p1
+---
+</details>
 <details><summary><b>android_kernel_oneplus_sm8850</b></summary>
 
 #### Branch: `oneplus/sm8850_b_16.0.0_oneplus_15` ✅
@@ -640,74 +708,6 @@ Daily automated report for OnePlus Kernel branches.
 * **Kernel Version:** `6.12.38`
 * **Commit SHA:** `c110289`
 * **Message:** Synchronize code for OnePlus PLR110_16.0.10.500(CN01)
----
-</details>
-<details><summary><b>kernel_manifest</b></summary>
-
-#### Branch: `oneplus/sm6375` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `c76cb2c`
-* **Message:**  add oneplus_nord_ce4_lite_5g_b.xml
----
-#### Branch: `oneplus/sm7550` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `eff3707`
-* **Message:** add oneplus_nord_ce4_b.xml (#162)
----
-#### Branch: `oneplus/sm7635` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `4f1c561`
-* **Message:** add oneplus_nord_ce6.xml
----
-#### Branch: `oneplus/sm7675` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `39d55cd`
-* **Message:** add oneplus_ace_3v_b.xml and oneplus_nord_4_b.xml
----
-#### Branch: `oneplus/sm8450` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `dad6e18`
-* **Message:** oneplus_10_pro_b.xml
----
-#### Branch: `oneplus/sm8475` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `e668dc9`
-* **Message:** correct spelling oneplus_ace2_b (#159)
----
-#### Branch: `oneplus/sm8550` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `9429a78`
-* **Message:** add oneplus_ace2_pro_b.xml
----
-#### Branch: `oneplus/sm8635` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `4621f02`
-* **Message:**  add oneplus_nord_5_b.xml
----
-#### Branch: `oneplus/sm8650` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `bf362d8`
-* **Message:** add oneplus_ace3_pro_b.xml,oneplus_pad_pro_b.xml,oneplus_pad2_b.xml (#157)
----
-#### Branch: `oneplus/sm8735` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `48b7872`
-* **Message:** add oneplus_nord_6.xml
----
-#### Branch: `oneplus/sm8750` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `f8e5067`
-* **Message:** add oneplus_pad_2_pro_b.xml & oneplus_pad_3_b.xml
----
-#### Branch: `oneplus/sm8845` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `60e801f`
-* **Message:** add oneplus_15r.xml
----
-#### Branch: `oneplus/sm8850` ✅
-* **Kernel Version:** `N/A`
-* **Commit SHA:** `ecdd480`
-* **Message:**  add oneplus_pad_3_pro.xml && oneplus_pad_4.xml
 ---
 </details>
 <details><summary><b>android_kernel_common_oneplus_sm7635</b></summary>

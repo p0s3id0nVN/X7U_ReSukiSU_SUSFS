@@ -1,5 +1,5 @@
 # 📱 OnePlusOSS Kernel Tracker
-> **Last Update:** Mon Dec 28 04:33:13 UTC 2026 (UTC)
+> **Last Update:** Mon Dec 28 15:28:41 UTC 2026 (UTC)
 Daily automated report for OnePlus Kernel branches.
 ### 📱 Kernel Status Report
 <details><summary><b>kernel_manifest</b></summary>
@@ -69,7 +69,7 @@ Daily automated report for OnePlus Kernel branches.
 * **Commit SHA:** `7bd020f`
 * **Message:** update rust to 1.82.0.p1
 ---
-#### Branch: `oneplus/sm8975` 🆕
+#### Branch: `oneplus/sm8975` ✅
 * **Kernel Version:** `N/A`
 * **Commit SHA:** `9a0a4af`
 * **Message:** Delete README202611228.md
